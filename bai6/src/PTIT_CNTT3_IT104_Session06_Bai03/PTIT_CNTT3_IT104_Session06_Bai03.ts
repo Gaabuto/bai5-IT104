@@ -1,0 +1,1 @@
+// abstract khong co phan than, chi co the dung trong abstract class, va khong can override
